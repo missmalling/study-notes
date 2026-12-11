@@ -1,6 +1,7 @@
 {
-  "cssTheme": "Light & Bright",
+  "cssTheme": "Ukiyo",
   "accentColor": "",
   "theme": "moonstone",
-  "showRibbon": true
+  "showRibbon": true,
+  "textFontFamily": "步林快写楷"
 }
