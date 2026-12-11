@@ -3,5 +3,6 @@
   "accentColor": "",
   "theme": "moonstone",
   "showRibbon": true,
-  "textFontFamily": "步林快写楷"
+  "textFontFamily": "步林快写楷",
+  "baseFontSizeAction": true
 }
