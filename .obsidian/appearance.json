@@ -1,5 +1,6 @@
 {
   "cssTheme": "Light & Bright",
   "accentColor": "",
-  "theme": "moonstone"
+  "theme": "moonstone",
+  "showRibbon": true
 }
